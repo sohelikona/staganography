@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Steganography Tool</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="bot.css">
+
+</head>
+<body>
+  <div class="container">
+    <h1>Steganography Tool</h1>
+
+
+    <div id="mainSection">
+      <button id="textStegoButton">Text Steganography</button>
+      <button id="imageStegoButton">Image Steganography</button>
+      <button id="videoStegoButton">Video Steganography</button>
+
+
+    </div>
+
+    <div id="textSection" class="hidden">
+      <h2>Text Steganography</h2>
+      <h3>Encode Text</h3>
+      <input type="file" id="textInput" accept=".txt">
+      <textarea id="textMessageInput" placeholder="Enter the secret message to encode"></textarea>
+      <button class="encodebtn" id="encodeTextSubmit">Encode Text</button>
+      
+      <h3>Decode Text</h3>
+      <input type="file" id="decodeTextInput" accept=".txt">
+      <button id="decodeTextSubmit">Decode Text</button>
+      <p id="decodedTextMessage"></p>
+    </div>
+
+    <div id="imageSection" class="hidden">
+      <h2>Image Steganography</h2>
+      <h3>Encode Image</h3>
+      <input type="file" id="imageInput" accept="image/*">
+      <textarea id="messageInput" placeholder="Enter the message to encode"></textarea>
+      <button class="encodebtn" id="encodeSubmit">Encode Image</button>
+      <canvas id="canvas"></canvas>
+      
+      <h3>Decode Image</h3>
+      <input type="file" id="decodeImageInput" accept="image/*">
+      <button id="decodeSubmit">Decode Image</button>
+      <p id="decodedMessage"></p>
+    </div>
+
+
+
+    <div id="videoSection" class="hidden">
+      <h2>Video Steganography</h2>
+      <h3>Encode Video</h3>
+      <input type="file" id="videoInput" accept="video/*">
+      <input type="file" id="hiddenVideoInput" accept="video/*" placeholder="Select the video to hide">
+      <button class="encodebtn" id="encodeVideoSubmit">Encode Video</button>
+
+      <h3>Decode Video</h3>
+      <input type="file" id="decodeVideoInput" accept="video/*">
+      <button id="decodeVideoSubmit">Decode Video</button>
+      <p id="decodedVideoMessage"></p>
+    </div>
+
+    <div class='wrap'>
+      Curious about my projects? Chat with&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    
+      <a href="https://xenon-tkqt.onrender.com/" target="_blank" class="glitch" data-text="Xenon">Xenon</a>
+  </div>
+  
+
+  <script src="script.js"></script>
+  <script src="videoSteganography.js"></script>
+</body>
+</html>
